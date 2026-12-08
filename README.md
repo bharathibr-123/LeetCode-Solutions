@@ -8,6 +8,7 @@
 | [0053-maximum-subarray](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [1470-shuffle-the-array](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
