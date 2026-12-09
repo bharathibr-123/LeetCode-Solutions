@@ -10,6 +10,7 @@
 | [0217-contains-duplicate](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [1470-shuffle-the-array](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
@@ -17,6 +18,7 @@
 | [0001-two-sum](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -48,4 +50,12 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
+## Math
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
