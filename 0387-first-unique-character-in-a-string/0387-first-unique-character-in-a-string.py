@@ -1,6 +1,9 @@
 class Solution:
     def firstUniqChar(self, s: str) -> int:
-        for i in range(len(s)):
-            if s.count(s[i]) == 1:
+        d = {}
+        for ch in s:
+            d[ch] = d.get(ch, 0) + 1
+        for i, ch in enumerate(s):
+            if d[ch] == 1:
                 return i
         return -1
