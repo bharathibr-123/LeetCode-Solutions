@@ -41,6 +41,7 @@
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
