@@ -48,6 +48,7 @@
 | [0242-valid-anagram](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1768-merge-strings-alternately](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -56,12 +57,14 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [0392-is-subsequence](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
