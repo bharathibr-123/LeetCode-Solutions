@@ -11,6 +11,7 @@
 | [0053-maximum-subarray](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0724-find-pivot-index](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [1313-decompress-run-length-encoded-list](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1313-decompress-run-length-encoded-list) |
@@ -31,6 +32,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0383-ransom-note) |
@@ -41,6 +43,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -75,6 +78,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -93,6 +97,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
@@ -120,4 +125,8 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0035-search-insert-position) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
