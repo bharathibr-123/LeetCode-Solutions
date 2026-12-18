@@ -1,13 +1,8 @@
 class Solution:
     def thirdMax(self, nums: list[int]) -> int:
-        nums=set(nums)
-        if len(nums)>=3:
-            k=max(nums)
-            nums.remove(k)
-            j=max(nums)
-            nums.remove(j)
-            return max(nums)
-        return max(nums)
+        l=sorted(set(nums), reverse=True)
+        return l[2] if len(l)>=3 else l[0]
+         
 
     
     
