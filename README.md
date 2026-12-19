@@ -20,6 +20,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0724-find-pivot-index](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
@@ -132,6 +133,7 @@
 | ------- |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
