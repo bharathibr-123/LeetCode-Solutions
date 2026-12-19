@@ -23,6 +23,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0724-find-pivot-index](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
+| [0860-lemonade-change](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [0905-sort-array-by-parity](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -196,5 +197,6 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 <!---LeetCode Topics End-->
