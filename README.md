@@ -153,6 +153,7 @@
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0258-add-digits](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -173,6 +174,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1389-create-target-array-in-the-given-order](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1920-build-array-from-permutation](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
@@ -243,4 +245,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
