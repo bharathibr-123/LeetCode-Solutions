@@ -101,6 +101,7 @@
 | [0383-ransom-note](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1768-merge-strings-alternately](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
@@ -153,6 +154,7 @@
 | ------- |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Counting
@@ -171,6 +173,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1389-create-target-array-in-the-given-order](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1920-build-array-from-permutation](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
