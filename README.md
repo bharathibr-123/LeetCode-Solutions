@@ -96,6 +96,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0242-valid-anagram) |
@@ -155,6 +156,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -177,6 +179,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1389-create-target-array-in-the-given-order](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1389-create-target-array-in-the-given-order) |
