@@ -56,6 +56,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
@@ -93,6 +94,7 @@
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
@@ -152,6 +154,7 @@
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0268-missing-number) |
