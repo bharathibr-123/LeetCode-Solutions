@@ -108,6 +108,7 @@
 | [0392-is-subsequence](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
+| [0520-detect-capital](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1768-merge-strings-alternately](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
