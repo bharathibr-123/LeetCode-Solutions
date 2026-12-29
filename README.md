@@ -59,6 +59,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
@@ -101,6 +102,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0049-group-anagrams) |
@@ -169,6 +171,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0258-add-digits) |
