@@ -167,6 +167,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0066-plus-one) |
