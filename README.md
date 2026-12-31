@@ -123,6 +123,7 @@
 | [0409-longest-palindrome](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
+| [0504-base-7](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0609-find-duplicate-file-in-system](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0609-find-duplicate-file-in-system) |
@@ -187,6 +188,7 @@
 | [0268-missing-number](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0504-base-7](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/0504-base-7) |
 | [1512-number-of-good-pairs](https://github.com/bharathibr-123/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
